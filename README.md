@@ -199,4 +199,8 @@ This project is being developed through weekly practical assignments focused on 
 
 ---
 
+<<<<<<< HEAD
 *Learning by exploring data, identifying patterns, and building practical data science skills.*
+=======
+*Learning by exploring data, identifying patterns, and building practical data science skills.*
+>>>>>>> fd45081 (Add Week 3 grouped statistics and machine learning)
