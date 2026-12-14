@@ -1,0 +1,71 @@
+{
+    "dataset": "data/survey_clean.csv",
+    "total_records": 1393,
+    "training_records": 1114,
+    "testing_records": 279,
+    "features": [
+        "Age",
+        "EdLevel",
+        "Employment",
+        "RemoteWork",
+        "OrgSize"
+    ],
+    "target": "ExperienceLevel",
+    "model": "Random Forest",
+    "accuracy": 0.8028673835125448,
+    "classification_report": {
+        "Junior": {
+            "precision": 0.64,
+            "recall": 0.6956521739130435,
+            "f1-score": 0.6666666666666666,
+            "support": 23.0
+        },
+        "Mid": {
+            "precision": 0.3333333333333333,
+            "recall": 0.5757575757575758,
+            "f1-score": 0.4222222222222222,
+            "support": 33.0
+        },
+        "Senior": {
+            "precision": 0.9593908629441624,
+            "recall": 0.8475336322869955,
+            "f1-score": 0.9,
+            "support": 223.0
+        },
+        "accuracy": 0.8028673835125448,
+        "macro avg": {
+            "precision": 0.6442413987591653,
+            "recall": 0.7063144606525382,
+            "f1-score": 0.662962962962963,
+            "support": 279.0
+        },
+        "weighted avg": {
+            "precision": 0.8590113348980223,
+            "recall": 0.8028673835125448,
+            "f1-score": 0.8242532855436082,
+            "support": 279.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            16,
+            6,
+            1
+        ],
+        [
+            7,
+            19,
+            7
+        ],
+        [
+            2,
+            32,
+            189
+        ]
+    ],
+    "class_labels": [
+        "Junior",
+        "Mid",
+        "Senior"
+    ]
+}
